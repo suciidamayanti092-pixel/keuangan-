@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff1f6;
+    color: #59434e;
+    padding: 20px 12px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin: 15px 0 25px;
+}
+
+header h1 {
+    color: #d66b98;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #987783;
+    font-size: 14px;
+}
+
+.saldo-card {
+    background: linear-gradient(135deg, #e88db1, #f4b6cd);
+    color: white;
+    padding: 25px 20px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(214, 107, 152, 0.18);
+    margin-bottom: 22px;
+}
+
+.saldo-card p {
+    font-size: 14px;
+}
+
+.saldo-card h2 {
+    font-size: 30px;
+    margin: 12px 0 25px;
+    overflow-wrap: anywhere;
+}
+
+.ringkasan {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.ringkasan div {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.ringkasan span {
+    font-size: 12px;
+}
+
+.ringkasan h3 {
+    font-size: 16px;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+}
+
+.form-card,
+.riwayat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(160, 100, 125, 0.08);
+}
+
+.form-card h2,
+.riwayat-card h2 {
+    font-size: 19px;
+    color: #d66b98;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 14px 0 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #f0c8d8;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    background: #fffafd;
+    color: #59434e;
+}
+
+input:focus,
+select:focus {
+    border-color: #df80a7;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #df80a7;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    background: #c9638d;
+}
+
+.transaksi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f7e5ed;
+}
+
+.info-transaksi {
+    min-width: 0;
+}
+
+.info-transaksi h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.info-transaksi p {
+    font-size: 12px;
+    color: #a18b95;
+}
+
+.kanan {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.nominal {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.masuk {
+    color: #329b73;
+}
+
+.keluar {
+    color: #df6685;
+}
+
+.hapus {
+    width: auto;
+    margin: 0;
+    padding: 6px 10px;
+    font-size: 11px;
+    background: #f8dce7;
+    color: #bf527d;
+}
+
+.kosong {
+    text-align: center;
+    padding: 20px 0;
+    color: #ad98a1;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #ad98a1;
+    font-size: 12px;
+    padding: 10px;
+}
+
+@media (max-width: 360px) {
+    .saldo-card h2 {
+        font-size: 24px;
+    }
+
+    .ringkasan h3 {
+        font-size: 13px;
+    }
+}
